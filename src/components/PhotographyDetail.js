@@ -1,11 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { paragraphWithOptionalLinks } from '../utils/paragraphWithOptionalLinks';
+import OrangeStage from './oranges/OrangeStage';
 import './Projects.css';
 import './Photography.css';
 
 const PhotographyDetail = ({ photo }) => {
   const [scrollProgress, setScrollProgress] = useState(0);
   const contentRef = useRef(null);
+  const orangesClusterRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -167,6 +169,46 @@ const PhotographyDetail = ({ photo }) => {
                 ))}
               </div>
             </div>
+          ) : photo.slug === 'oranges' ? (
+            <>
+              <div
+                ref={orangesClusterRef}
+                className={
+                  'oranges-cluster' +
+                  (paragraphs.length === 0 ? ' oranges-cluster--flush' : '')
+                }
+              >
+                <div className="oranges-cluster-grid">
+                  {photo.gallery.slice(0, 4).map((src, index) => (
+                    <figure key={`${index}-${src}`} className="photography-detail-gallery-figure">
+                      <img
+                        src={src}
+                        alt={`${photo.title} ${index + 1}`}
+                        className="photography-detail-gallery-image"
+                        width="1024"
+                        height="682"
+                        loading="lazy"
+                      />
+                    </figure>
+                  ))}
+                </div>
+                <OrangeStage scrollRef={orangesClusterRef} />
+              </div>
+              {photo.gallery.length > 4 ? (
+                <div className="photography-detail-gallery">
+                  {photo.gallery.slice(4).map((src, index) => (
+                    <figure key={`${index + 4}-${src}`} className="photography-detail-gallery-figure">
+                      <img
+                        src={src}
+                        alt={`${photo.title} ${index + 5}`}
+                        className="photography-detail-gallery-image"
+                        loading="lazy"
+                      />
+                    </figure>
+                  ))}
+                </div>
+              ) : null}
+            </>
           ) : (
           <div
             className={

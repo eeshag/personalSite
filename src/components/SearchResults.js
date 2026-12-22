@@ -8,7 +8,13 @@ import './Projects.css';
 import './Home.css';
 
 const formatDate = (dateString) => {
-  const date = new Date(dateString);
+  let date;
+  const isoMatch = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateString);
+  if (isoMatch) {
+    date = new Date(Number(isoMatch[1]), Number(isoMatch[2]) - 1, Number(isoMatch[3]));
+  } else {
+    date = new Date(dateString);
+  }
   if (Number.isNaN(date.getTime())) return dateString;
   return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 };

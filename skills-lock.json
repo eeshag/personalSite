@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "r3f-animation": {
+      "source": "enzed/r3f-skills",
+      "sourceType": "github",
+      "skillPath": "skills/r3f-animation/SKILL.md",
+      "computedHash": "62f33d1743977d44903befd1256c53bafb092ea314cec8c58802d509f95f0e42"
+    },
+    "r3f-interaction": {
+      "source": "enzed/r3f-skills",
+      "sourceType": "github",
+      "skillPath": "skills/r3f-interaction/SKILL.md",
+      "computedHash": "f2088681a710cf7b55f3b13381c5575d107e5928952d8ec1d901dbcd678081b6"
+    },
+    "threejs-materials": {
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-materials/SKILL.md",
+      "computedHash": "85644169f4565a3aaff2a5e9a4eb3b070c67e92bbd002f544fad6898cb7c2f64"
+    },
+    "threejs-r3f": {
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-r3f/SKILL.md",
+      "computedHash": "c49e6e0fab4f449909556e1371e82c4dbabd58800064a1a14db64712587dc718"
+    }
+  }
+}
