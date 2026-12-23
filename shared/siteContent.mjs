@@ -278,6 +278,53 @@ How to build and integrate an AI-powered web application end to end, including a
 Future Plans
 Add video analysis, support multiple languages, and work toward real-world adoption in schools.`
   },
+  {
+    id: 7,
+    type: 'project',
+    name: 'Not From Scratch',
+    title: 'Not From Scratch',
+    slug: 'not-from-scratch',
+    url: '/projects/not-from-scratch',
+    icon: '\u{1F63A}',
+    color: '#FF8C1A',
+    date: '2026-12-22',
+    dateAdded: 'Dec 22, 2026',
+    summary:
+      'A gaming website that recreates and improves original Scratch projects with modern graphics, new features, and a nostalgic timeline of Eesha\'s programming journey.',
+    keywords: ['scratch', 'games', 'gaming', 'react', 'vite', 'timeline', 'nostalgia', 'web games', 'cats'],
+    fullText: `Go to the site: https://not-from-scratch.vercel.app/
+Not From Scratch is a gaming website where I recreate and improve games from my original Scratch projects, combining nostalgia with my current programming skills.
+Each game is reimagined with improved graphics, new features, more customization options, or a more user-friendly experience while preserving the original concept.
+Why I Made This Project
+Scratch is what initially introduced me to programming and played a huge role in getting me to where I am today.
+Looking back at my old projects makes me sentimental and proud of what I accomplished with the skills I had at the time.
+I wanted to celebrate where my coding journey began while showcasing how much I have grown as a developer.
+I also wanted to explore game development, an area of programming I hadn't worked much with outside of Scratch.
+How I Built It
+Revisited my original Scratch projects, identifying opportunities to improve their graphics, mechanics, features, and overall user experience.
+Recreated the games using modern web development technologies while maintaining their original ideas and personalities.
+Developed a chronological timeline to showcase my progression as a programmer.
+Frontend: React and Vite, creating an interactive web application with playable games, animations, and custom interfaces.
+Platform: Fully web-based gaming website, allowing users to play games directly in their browser.
+Design Focus: A playful, nostalgic aesthetic inspired by Scratch, incorporating animated falling Scratch cats and creative design elements.
+A chronological timeline that visually represents my programming journey.
+Balancing modern graphics and intuitive game mechanics with the charm of my original projects.
+How the Website Works
+The homepage features animated falling Scratch cats and a timeline organized by the original publication dates of my Scratch projects.
+One side of the timeline displays interactive game cards that users can click to play the recreated games.
+The other side displays the original publication date, a description of the game, and a link to play the original Scratch version.
+An information page explains the inspiration, purpose, and personal significance behind the website.
+What I Learned
+How to develop interactive browser-based games, including game mechanics, animations, controls, and user interactions.
+How small design decisions can make games more enjoyable, accessible, and intuitive.
+How to revisit and improve existing projects without losing what made them special in the first place.
+The importance of appreciating my progress as a programmer and recognizing how even my earliest projects contributed to my current abilities.
+Future Plans
+Continue recreating more of my original Scratch projects and expanding the timeline.
+Introduce more advanced game mechanics, customization options, and interactive features.
+Experiment with different game development technologies and graphics.
+Continue improving the overall gaming experience while preserving the nostalgia and personality behind the website.`
+  },
 ];
 
 export const blogs = [
@@ -1010,6 +1057,7 @@ export const currentlyConsuming = [
 export const suggestedQuestions = [
   'What projects has Eesha built?',
   'What is Fair Lens?',
+  'What is Not From Scratch?',
   'What is Study Goblin?',
   'What is People vs. Pavement about?',
   'What is Eesha interested in?',
